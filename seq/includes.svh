@@ -1,0 +1,5 @@
+`include "base_seq.sv"
+`include "write_seq.sv"
+`include "read_seq.sv"
+`include "wr_rd_seq.sv"
+`include "virtual_seq.sv"
